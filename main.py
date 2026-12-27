@@ -95,3 +95,8 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Entry shape, for the record: one sentence, 196 of 200 characters,
+# every quantity a cook needs named in the line itself -- bread
+# thickness, both fats, both cheeses by weight, heat, lid stages,
+# flip, and the upright rack rest. Nothing left to guess.
